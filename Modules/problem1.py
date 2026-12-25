@@ -4,7 +4,3 @@
 # How I wonder what you are!
 # Up above the world so high...""")
 
-# This is question no.3
-import pyjokes
-joke= pyjokes.get_jokes()
-print(joke)

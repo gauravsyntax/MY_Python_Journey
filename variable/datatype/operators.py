@@ -10,7 +10,32 @@ True or False). Examples include ==, !=, >, <, >=, and <=.
 4. Assignment Operators: These operators are used to assign values to variables. Examples include =, +=, -=, *=, /=, %=, **=, and //=.
 """
 
-a=1
-b=2
-print(a+b) # Addition and this is the arithmetic operator
+# This is the arthemetic operator
 
+# a=1
+# b=2
+# print(a+b) # Addition and this is the arithmetic operator
+
+
+# This is the assignment  operator
+
+# a=5-2
+# print(a)
+# b=8
+# b+=2
+# b-=3
+# b*=4
+# b/=2
+# print(b)
+
+# Comprasion operators
+g=0>2
+print(g)
+a=3289<3693
+print(a)
+
+# It gives always the bullion answer
+
+# Logical operators
+d=5==5
+print(d)

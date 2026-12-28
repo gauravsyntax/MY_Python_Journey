@@ -29,13 +29,17 @@ True or False). Examples include ==, !=, >, <, >=, and <=.
 # print(b)
 
 # Comprasion operators
+
+"""
 g=0>2
 print(g)
 a=3289<3693
 print(a)
 
+d=5==5
+print(d)
+
+"""
 # It gives always the bullion answer
 
 # Logical operators
-d=5==5
-print(d)
